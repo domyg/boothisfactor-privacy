@@ -1,2 +1,2 @@
 # boothisfactor-privacy
-Privacy policy per l'applicazione Boothisfactor
+Boothisfactor's Privacy Policy
